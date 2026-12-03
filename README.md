@@ -13,18 +13,13 @@ Descrição:
 O projeto Crítika visa em oferecer formas de avaliar e exibir livros de interesse para os estudantes, ele permitirá que os usuarios possam interagir com outras resenhas e criará uma media de nota para a obra. 
 
 Persona:
-Uma garota chamada Isabela, que tem 18 anos, gosta de ler livros, ouvir música enquanto lê e imagina coisas em livros, não gosta de livros que tenha desenhos. Ela achou uma plataforma que tem livros que não tem páginas com desenhos, se ela ir na aba de pesquisa ela acha esses livros rápido e prático sem perder muito tempo. 
+Uma garota chamada Isabela, que tem 18 anos, gosta de ler livros, ouvir música enquanto lê e imagina coisas em livros, não gosta de livros que tenha ilustrações. Ela achou uma plataforma que tem livros que não tem páginas com desenhos, se ela ir na aba de pesquisa ela acha esses livros rápido e prático sem perder muito tempo. 
 
-
-
-
-<img width="1408" height="768" alt="Gemini_Generated_Image_dkmz02dkmz02dkmz (2)" src="https://github.com/user-attachments/assets/50e567e9-8f8a-49b7-88cc-05b3d6d6e168" />
+<img width="896" height="1200" alt="image_270a5338 (1)" src="https://github.com/user-attachments/assets/d964ef05-6ab3-4a92-8c9a-2f1002fb4742" />
 
 #Wireframe:
 <img width="1920" height="1080" alt="WIN_20261022_16_53_00_Pro" src="https://github.com/user-attachments/assets/1bc1d315-a7aa-4f7a-9761-16909e1a4391" />
 <img width="1920" height="1080" alt="WIN_20261022_16_53_24_Pro" src="https://github.com/user-attachments/assets/4d838c04-b5ae-48e6-9f61-0a904a93244d" />
-
-
 
 #Design:
 <img width="1366" height="2304" alt="home (11)" src="https://github.com/user-attachments/assets/d976982d-a5cb-4047-9bc5-3b1def501ae5" />
