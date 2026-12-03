@@ -13,8 +13,6 @@ Descrição:
 O projeto Crítika visa em oferecer formas de avaliar e exibir livros de interesse para os estudantes, ele permitirá que os usuarios possam interagir com outras resenhas e criará uma media de nota para a obra. 
 
 Persona:
-Uma garota chamada Isabela, que tem 18 anos, gosta de ler livros, ouvir música enquanto lê e imagina coisas em livros, não gosta de livros que tenha ilustrações. Ela achou uma plataforma que tem livros que não tem páginas com desenhos, se ela ir na aba de pesquisa ela acha esses livros rápido e prático sem perder muito tempo. 
-
 <img width="896" height="1200" alt="image_270a5338 (1)" src="https://github.com/user-attachments/assets/d964ef05-6ab3-4a92-8c9a-2f1002fb4742" />
 
 #Wireframe:
