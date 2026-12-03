@@ -1,0 +1,294 @@
+@font-face {
+    font-family: 'SerpAndMolot';
+    src: url('../fonts/Serp-And-Molot.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'PlayFairDisplay';
+    src: url('../fonts/PlayfairDisplay.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Alice';
+    src: url('../fonts/Alice-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+body {
+    background-color: #edd8ff;
+    margin: 0;
+    font-family: 'PlayFairDisplay', 'Alice';
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+
+
+.topo-pagina {
+    text-align: center;
+    padding-top: 100px;
+}
+
+.imagem-gato {
+    width: 500px;
+    height: auto;
+    margin-bottom: 5px;
+}
+
+.topo-pagina h1 {
+    color: #3b1d66;
+    font-size: 65px;
+    margin: 0;
+   font-family: 'PlayFairDisplay';
+    margin-bottom: 0px;
+    font-weight: bold;
+}
+
+.mudarCor {
+     font-family: 'SerpAndMolot';
+     font-weight: normal;
+    color: #b076df;
+}
+
+.introducao {
+    max-width: 1300px;
+    text-align: center;
+    color: #3b1d66;
+    line-height: 1.6;
+    padding: 50px;
+    font-size: 30px;
+    font-family: 'Alice';
+
+}
+
+.carrossel-secao {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    padding-bottom: 40px;
+}
+
+.carrossel-container {
+    display: flex;
+    height: 100%;
+    align-items: center;
+    gap: 15px;
+}
+
+.card {
+    border-radius: 12px;
+    padding: 10px;
+    text-align: center;
+
+}
+
+.capa-livro {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.card p {
+
+    font-size: 13px;
+    font-weight: bold;
+    color: #3b1d66;
+    text-align: center;
+}
+
+.menor {
+    transform: scale(0.85);
+    margin-top: 20px;
+    margin-left: -18px;
+    margin-right: -18px;
+    z-index: 1;
+}
+
+.maior {
+    transform: scale(1.2);
+    margin-top: -20px;
+    margin-left: 24px;
+    margin-right: 24px;
+    z-index: 3;
+}
+
+.medio {
+    width: 240px;
+    margin-top: 10px;
+    z-index: 2;
+}
+
+
+
+
+.carrossel-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    width: 100%;
+}
+
+.card p {
+    margin: 15px 0 5px 0;
+    display: block;
+    margin-top: -50px;
+    text-align: center;
+    font-size: 25px;
+      font-size: 30px;
+    font-family: 'PlayfairDisplay';
+}
+
+.bloco-inferior {
+    margin-top: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 60px;
+
+    padding: 40px 20px;
+}
+
+.coluna-texto-inferior {
+    flex: 1;
+    max-width: 600px;
+}
+
+.coluna-texto-inferior h2 {
+    color: #3b1d66;
+    margin-top: 0;
+
+    font-size: 40px;
+}
+
+.coluna-texto-inferior p {
+    color: #3b1d66;
+    line-height: 1.4;
+    font-size: 25px;
+    margin: 0;
+    
+    font-family: 'Alice';
+
+}
+
+.formulario {
+    background: linear-gradient(180deg, #d7a6fa 0%, #ebd3ff 100%);
+    padding: 30px;
+    border-radius: 20px;
+    width: 350px;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+    font-size: 15px;
+    font-family: 'Alice';
+
+}
+
+
+.avatar-usuario {
+
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 35px;
+    color: #b385f0;
+}
+
+.formulario input {
+    width: 100%;
+    padding: 12px 18px;
+    background-color: #d7b2ff;
+    border: 2px solid #af86e4;
+    border-radius: 25px;
+    box-sizing: border-box;
+    outline: none;
+    font-size: 15px;
+    font-family: 'Alice';
+
+}
+
+.formulario button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+    background-color: #b277fa;
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.criar-conta {
+    color: #b076df;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.rodape-pagina {
+    width: 100%;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    padding-top: 20px;
+    font-size: 23px;
+    gap: 900px;
+    color: #624f9e;
+    background-color: rgb(240, 229, 250);
+    margin-top: 20px;
+}
+
+
+
+.formulario button:hover {
+    background-color: #956af8;
+
+
+}
+
+.formulario input:hover {
+    border-color: #ae78f0;
+    background-color: #e8ccff;
+}
+
+a:hover {
+    color: #844eff;
+    text-decoration: underline;
+}
+
+a {
+    
+    font-family: 'Alice';
+
+    color: #b076df;
+    text-decoration: none;
+    margin-left: 15px;
+
+}
+
+.sobrepor {
+    display: block;
+    margin-top: -90px;
+    text-align: center;
+    font-size: 25px;
+}
+
+/*fim da pagina de inicio.*/
