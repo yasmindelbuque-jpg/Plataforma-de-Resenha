@@ -1,0 +1,223 @@
+@font-face {
+    font-family: 'PlayFairDisplay';
+    src: url('../fonts/PlayfairDisplay.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Alice';
+    src: url('../fonts/Alice-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #edd8ff;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'PlayFairDisplay';
+    min-height: 100vh;
+}
+
+.voltar {
+    width: 30px;
+    height: auto;
+    position: absolute;
+    top: 35px;
+    right: 35px;
+    cursor: pointer;
+}
+
+
+.fundoClaro {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 260px;
+    background-color: #efe7fa;
+    z-index: -1;
+}
+
+
+.fundoLivro {
+
+    width: 240px;
+    height: 310px;
+    display: block;
+    object-fit: cover;
+    margin: 50px auto 50px auto;
+    border-radius: 10px;
+    margin-bottom: 50px;
+}
+
+
+.informacoes {
+    width: 900px;
+    height: 350px;
+    background: linear-gradient(180deg, #d7a6fa 0%, #ebd3ff 100%);
+    border-radius: 16px;
+    padding: 45px 80px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    row-gap: 45px;
+    column-gap: 100px;
+    align-items: center;
+}
+
+
+.informacoes p {
+    font-size: 30px;
+    color: #111111;
+    
+}
+
+.secao-resenhas {
+    padding: 20px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.card-resenha {
+    background: linear-gradient(180deg, #d7a6fa 0%, #ebd3ff 100%);
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 15px;
+    width: 700px;
+    height: auto;
+    overflow-wrap: break-word;
+}
+
+.resenha-topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.resenha-topo h4 {
+      font-family: 'PlayFairDisplay';
+    margin: 0;
+    font-size: 18px;
+    color: #241b2b;
+}
+
+.badge-spoilers {
+    background-color: #fef08a;
+    color: #854d0e;
+    padding: 3px 8px;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.texto-resenha {
+      font-family: 'Alice';
+    font-size: 13px;
+    line-height: 1.4;
+    margin-bottom: 12px;
+    text-wrap: pretty;
+    overflow-wrap: break-word;
+}
+
+.resenha-rodape {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+
+    font-size: 12px;
+    color: #581c87;
+}
+
+.interacoes {
+    display: flex;
+    gap: 10px;
+
+    margin-left: auto;
+}
+
+img {
+    width: 40px;
+    height: 40px;
+    margin-left: 5px;
+
+}
+
+.botoes-status {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    width: 900px;
+    height: 100px;
+    
+
+}
+
+.status {
+    margin-top: 40px;
+    margin-bottom: 20px;
+    background-color: rgb(247, 245, 255);
+    width: 200px;
+    height: 40px;
+    border-radius: 10px;
+    font-size: 16px;
+    color: #3e2866;
+      font-family: 'PlayFairDisplay';
+      font-weight: 600;
+}
+
+.status:hover {
+    background-color: rgb(231, 227, 250);
+    cursor: pointer;
+}
+
+.status:active {
+    box-shadow: 0 2px #eeeeee;
+    transform: translateY(4px);
+}
+
+.estrelasSpolier {
+    margin-left: 550px;
+
+}
+
+.rating {
+    display: inline-flex;
+    flex-direction: row-reverse;
+    gap: 5px;
+}
+
+.rating input {
+    display: none;
+}
+
+.rating label {
+    display: inline-block;
+    width: 35px;
+    height: 35px;
+    cursor: pointer;
+    background-image: url('../imgs/estrelinha.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+
+
+}
+
+.qtdAvaliar p {
+    font-size: 5px;
+}
